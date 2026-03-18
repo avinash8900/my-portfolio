@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+
+    header p {
+      font-size: 18px;
+      color: #ccc;
+    }
+
+    nav {
+      background: #333;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #4CAF50;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .about, .projects, .contact {
+      background: white;
+      margin: 20px auto;
+      max-width: 900px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .projects .card {
+      background: #fafafa;
+      margin: 15px;
+      padding: 20px;
+      border-radius: 8px;
+      display: inline-block;
+      width: 250px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    @media (max-width: 600px) {
+      .projects .card {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Your Name</h1>
+  <p>Web Developer | Designer | Freelancer</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="about">
+  <h2>About Me</h2>
+  <p>Hello! Main ek web developer hoon aur mujhe websites banana pasand hai.</p>
+</section>
+
+<section id="projects" class="projects">
+  <h2>My Projects</h2>
+
+  <div class="card">
+    <h3>Project 1</h3>
+    <p>Website design project</p>
+  </div>
+
+  <div class="card">
+    <h3>Project 2</h3>
+    <p>Portfolio website</p>
+  </div>
+
+  <div class="card">
+    <h3>Project 3</h3>
+    <p>Business website</p>
+  </div>
+
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <p>Email: your@email.com</p>
+  <p>Phone: 1234567890</p>
+</section>
+
+<footer>
+  <p>© 2026 Your Name | Portfolio</p>
+</footer>
+
+</body>
+</html>
